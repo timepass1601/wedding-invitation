@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#431015" />
+  <title>Wedding Invitation — Bint-e-Habibullah &amp; M Ziyan Shahid</title>
+  <meta name="description" content="Interactive digital wedding invitation for Bint-e-Habibullah &amp; Muhammad Ziyan Shahid — Nikkah (21st January 2027) &amp; Barat (23rd January 2027), Lahore." />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+
+  <!-- Google Fonts: Calligraphy, Serif, Clean Sans & Urdu Nastaliq -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Lato:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Elegant Loading Curtain -->
+  <div id="loadingScreen" class="loading-screen" aria-hidden="true">
+    <div class="loading-monogram">H &amp; Z</div>
+  </div>
+
+  <!-- Discreet Top-Left Countdown Reopen Pill -->
+  <button type="button" id="floatingCountdownBtn" class="floating-countdown-btn" aria-label="View wedding countdown">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+    </svg>
+    <span>Countdown</span>
+  </button>
+
+  <!-- Discreet Right-Side Page Indicator Dots -->
+  <nav id="navDots" class="nav-dots" aria-label="Invitation pages"></nav>
+
+  <!-- Main Full-Screen Invitation Viewport -->
+  <main class="app-viewport">
+    <div id="invitationStage" class="invitation-stage">
+      <div id="pagesTrack" class="pages-track">
+
+        <!-- ================================================================
+             PAGE 0: Split-Screen Physical Cover (Matches 1000490345.jpg)
+             Left ~53% maroon/burgundy flap + Right ~47% peeking cream Dua card
+             Full-width gold ribbon + independent floral ornament + H & Z seal
+             ================================================================ -->
+        <section id="page-cover" class="invitation-page cover-page is-active" aria-label="Wedding Invitation Cover" aria-hidden="false">
+          <!-- Underneath: Full Dua card (right half peeks out beside the maroon flap) -->
+          <div class="cover-inner-peek" aria-hidden="true">
+            <img class="card-bg-img" src="assets/dua/dua-card.jpg" alt="" />
+          </div>
+
+          <!-- Left Half (~53.2%): Deep burgundy/maroon embossed book-style flap -->
+          <div id="coverFront" class="cover-front cover-half-flap" role="button" tabindex="0" aria-label="Open wedding invitation cover">
+            <div class="cover-emboss-frame" aria-hidden="true"></div>
+
+            <!-- Gold Embossed Title -->
+            <div class="cover-top">
+              <h1 class="cover-title">Invitation</h1>
+              <svg class="cover-filigree" viewBox="0 0 200 18" aria-hidden="true">
+                <line x1="8" y1="9" x2="78" y2="9" stroke="#e5c67e" stroke-width="1.2" opacity="0.88" />
+                <circle cx="84" cy="9" r="2.2" fill="none" stroke="#e5c67e" stroke-width="1.2" />
+                <path d="M90 9 Q100 1 110 9 Q100 17 90 9 Z" fill="#d9b45f" opacity="0.92" />
+                <circle cx="116" cy="9" r="2.2" fill="none" stroke="#e5c67e" stroke-width="1.2" />
+                <line x1="122" y1="9" x2="192" y2="9" stroke="#e5c67e" stroke-width="1.2" opacity="0.88" />
+              </svg>
+            </div>
+
+            <!-- Spacer reserved for the independent ribbon / floral / wax seal layers -->
+            <div class="cover-emblem-spacer" aria-hidden="true"></div>
+
+            <!-- January 2027 Calendar with Hearts on 21 & 23 -->
+            <div class="cover-calendar-wrap">
+              <div class="cover-month-banner">
+                <span id="coverMonthEn">JANUARY</span>
+                <span class="urdu-month" id="coverMonthUr" lang="ur" dir="rtl">جنوری</span>
+              </div>
+              <div id="coverCalendarGrid" class="cover-calendar-grid" aria-label="January 2027 Calendar"></div>
+            </div>
+
+            <!-- Bottom Embossed Couple Names -->
+            <div class="cover-bottom">
+              <svg class="cover-filigree mb-1" viewBox="0 0 200 18" aria-hidden="true">
+                <line x1="12" y1="9" x2="80" y2="9" stroke="#e5c67e" stroke-width="1.15" opacity="0.85" />
+                <path d="M90 9 L100 3 L110 9 L100 15 Z" fill="none" stroke="#e5c67e" stroke-width="1.2" />
+                <circle cx="100" cy="9" r="2" fill="#e5c67e" />
+                <line x1="120" y1="9" x2="188" y2="9" stroke="#e5c67e" stroke-width="1.15" opacity="0.85" />
+              </svg>
+              <p id="coverBrideName" class="cover-names">Bint-e-Habibullah</p>
+              <div class="cover-amp-row">
+                <span class="cover-amp-line"></span>
+                <span class="cover-amp">&amp;</span>
+                <span class="cover-amp-line"></span>
+              </div>
+              <p id="coverGroomName" class="cover-names">M Ziyan Shahid</p>
+              <svg class="cover-filigree mt-1" viewBox="0 0 200 18" aria-hidden="true">
+                <line x1="18" y1="9" x2="82" y2="9" stroke="#e5c67e" stroke-width="1.15" opacity="0.78" />
+                <circle cx="100" cy="9" r="2.6" fill="#e5c67e" />
+                <line x1="118" y1="9" x2="182" y2="9" stroke="#e5c67e" stroke-width="1.15" opacity="0.78" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Independent Layer: FULL-WIDTH Braided Gold Ribbon across BOTH halves -->
+          <div class="cover-ribbon-full" aria-hidden="true"></div>
+
+          <!-- Independent Layer: Floral Ornament Crown (centered on left maroon flap) -->
+          <div class="cover-floral-layer" aria-hidden="true">
+            <img src="assets/cover/floral-ornament.png" alt="" />
+          </div>
+
+          <!-- Independent Layer: Antique-Gold Wax Seal H & Z + Long Stem -->
+          <div class="cover-seal-layer" aria-hidden="true">
+            <img src="assets/cover/wax-seal.png" alt="H &amp; Z Wax Seal" />
+            <span class="cover-seal-stem"></span>
+          </div>
+
+          <button type="button" id="coverOpenCta" class="cover-open-cta">
+            Tap to Open Invitation
+          </button>
+        </section>
+
+        <!-- ================================================================
+             PAGE 1: Dua & Blessings (Original Urdu Card)
+             ================================================================ -->
+        <section id="page-dua" class="invitation-page dua-page" aria-label="Dua and Blessings" aria-hidden="true">
+          <img id="duaCardImg" class="card-bg-img" src="assets/dua/dua-card.jpg" alt="Original Urdu Dua and blessings card" />
+          <div id="duaAccessibleText" class="sr-only-text" lang="ur" dir="rtl"></div>
+        </section>
+
+        <!-- Ceremony pages (Nikkah, Barat, and future events) are dynamically rendered here from data/events.json with crisp HTML/CSS typography over clean floral card backgrounds -->
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Subtle Bottom Swipe / Scroll Hint -->
+  <button type="button" id="pageFooterHint" class="page-footer-hint is-bouncing" aria-label="Next invitation page">
+    <span>Swipe up or tap to open invitation</span>
+  </button>
+
+  <!-- ======================================================================
+       Reusable Theme-Matched Popup Modal Overlay
+       ====================================================================== -->
+  <div id="popupOverlay" class="popup-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div id="popupDialog" class="popup-dialog">
+      <button type="button" id="popupCloseBtn" class="popup-close" aria-label="Close popup">&times;</button>
+      <div id="popupBody"></div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+  <!-- Application Modules -->
+  <script src="js/calendar.js"></script>
+  <script src="js/popups.js"></script>
+  <script src="js/cover-animation.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

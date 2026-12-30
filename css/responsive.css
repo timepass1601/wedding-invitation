@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Responsive Shell Adjustments
+   Inner card typography scales automatically via cqw container queries.
+   Right-side navigation dots shown on desktop (>= 992px) only.
+   ========================================================================== */
+
+/* Hide right-side navigation dots on tablets and mobile phones */
+@media (max-width: 991.98px) {
+  .nav-dots {
+    display: none;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .invitation-stage {
+    width: min(94vw, calc(min(84dvh, 760px) * 0.724138));
+  }
+
+  .floating-countdown-btn {
+    top: max(8px, env(safe-area-inset-top));
+    left: max(8px, env(safe-area-inset-left));
+    font-size: 0.6rem;
+    padding: 5px 10px;
+  }
+
+  .page-footer-hint {
+    bottom: max(8px, env(safe-area-inset-bottom));
+    font-size: 0.6rem;
+    padding: 3px 11px;
+  }
+
+  .popup-dialog {
+    padding: 24px 16px 20px;
+    max-height: 90dvh;
+  }
+
+  .countdown-num {
+    font-size: 1.38rem;
+  }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+  .invitation-stage {
+    width: calc(88dvh * 0.724138);
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "couple": {
+    "bride": "Bint-e-Habibullah",
+    "brideShort": "H",
+    "groom": "M Ziyan Shahid",
+    "groomFull": "Muhammad Ziyan Shahid",
+    "groomShort": "Z",
+    "monogram": "H & Z"
+  },
+  "dates": {
+    "displayRange": "21st & 23rd JANUARY 2027",
+    "countdownTarget": "2027-01-21T19:00:00+05:00",
+    "countdownLabel": "Countdown to Nikkah Ceremony",
+    "calendarYear": 2027,
+    "calendarMonth": 0,
+    "calendarMonthLabel": "JANUARY",
+    "calendarMonthUrdu": "جنوری",
+    "highlightedDays": [
+      21,
+      23
+    ]
+  },
+  "countdown": {
+    "title": "COUNTDOWN TO CELEBRATION",
+    "subtitle": "You are cordially invited to celebrate the Wedding Ceremony of",
+    "enterButton": "ENTER INVITATION"
+  },
+  "dua": {
+    "id": "dua",
+    "title": "Dua & Blessings",
+    "backgroundImage": "assets/dua/dua-card.jpg",
+    "altText": "Original Urdu Dua and blessings card for Bint-e-Habibullah and Muhammad Ziyan Shahid",
+    "headingUrdu": "شروع اللہ کے نام سے",
+    "subheadingUrdu": "جو بڑا مہربان اور نہایت رحم کرنے والا ہے۔",
+    "bodyUrdu": "اللہ تعالیٰ کی حمد و ثناء اور نبی کریم صلی اللہ علیہ وسلم پر لا تعداد درود و سلام، الحمد للہ پروردگار کی رحمتوں اور سیٹھ محمد شفیع (کیلو والے) اور سیٹھ محمد اعجاز (کیلو والے) کی دعاؤں کا ثمر، ہمارا گھرانہ ایک بار پھر ایک احسن فریضہ کی ادائیگی سے مہک رہا ہے، نبی کریم صلی اللہ علیہ وسلم کی سنت کی ادائیگی سے بننے والے اس جوڑے کے لئے دُعا ہے رب العزت ان کو ایثار اور قربانی کے جذبے سے اپنی نئی زندگی گزارنے کی توفیق عطاء فرمائے اور ہر قسم کے شر سے محفوظ فرمائے۔ (آمین)"
+  },
+  "rsvp": {
+    "title": "R.S.V.P.",
+    "subtitle": "We would be honored by your gracious presence. Please reach out to confirm your attendance.",
+    "primaryContacts": [
+      {
+        "name": "Ch. Lutaf Ullah",
+        "phoneDisplay": "0300-4126308",
+        "phoneTel": "+923004126308",
+        "whatsapp": "923004126308"
+      },
+      {
+        "name": "Ch. Asmat Ullah",
+        "phoneDisplay": "0300-4165538",
+        "phoneTel": "+923004165538",
+        "whatsapp": "923004165538"
+      },
+      {
+        "name": "M. Ahmad",
+        "phoneDisplay": "0345-4654660",
+        "phoneTel": "+923454654660",
+        "whatsapp": "923454654660"
+      },
+      {
+        "name": "Ch. M. Hussnain Nasir",
+        "phoneDisplay": "0324-4840214",
+        "phoneTel": "+923244840214",
+        "whatsapp": "923244840214"
+      },
+      {
+        "name": "Hafiz M. Abdullah Ch.",
+        "phoneDisplay": "0325-7103030",
+        "phoneTel": "+923257103030",
+        "whatsapp": "923257103030"
+      }
+    ]
+  },
+  "lookingForward": {
+    "title": "Looking Forward",
+    "message": "Your prayers, love, and gracious presence will make these blessed celebrations truly unforgettable for our families. We eagerly look forward to welcoming you and celebrating together."
+  },
+  "pageSequence": [
+    "cover",
+    "dua",
+    "nikkah",
+    "barat"
+  ]
+}

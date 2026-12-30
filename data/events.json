@@ -1,0 +1,144 @@
+[
+  {
+    "id": "nikkah",
+    "title": "Nikkah Ceremony",
+    "functionName": "NIKKAH",
+    "subtitle": "Programme (InshaAllah)",
+    "backgroundImage": "assets/ceremonies/nikkah-bg.jpg",
+    "dateDisplay": "On Thursday 21st Jan 2027",
+    "startDateTime": "2027-01-21T19:00:00+05:00",
+    "endDateTime": "2027-01-21T22:00:00+05:00",
+    "startTimeDisplay": "7:00 PM",
+    "schedule": [
+      {
+        "label": "Reception of Nikkah",
+        "time": "7:00 PM"
+      },
+      {
+        "label": "Nikkah",
+        "time": "7:30 PM"
+      },
+      {
+        "label": "Dinner",
+        "time": "8:00 PM"
+      }
+    ],
+    "venue": {
+      "name": "TOPAZ MARQUEE (M-2)",
+      "address": "Behind LDA Sports Complex, Johar Town, Lahore",
+      "contacts": [
+        "042-35401313",
+        "042-35401616",
+        "042-35401516"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Topaz+Marquee+M-2+Behind+LDA+Sports+Complex+Johar+Town+Lahore"
+    },
+    "calendar": {
+      "summary": "Nikkah Ceremony — Bint-e-Habibullah & M Ziyan Shahid",
+      "description": "Reception of Nikkah: 7:00 PM | Nikkah: 7:30 PM | Dinner: 8:00 PM\nVenue: Topaz Marquee (M-2), Behind LDA Sports Complex, Johar Town, Lahore.\nVenue Contacts: 042-35401313, 35401616, 35401516",
+      "location": "Topaz Marquee (M-2), Behind LDA Sports Complex, Johar Town, Lahore",
+      "timezone": "Asia/Karachi"
+    },
+    "hotspots": {
+      "programme": {
+        "top": "46%",
+        "left": "22%",
+        "width": "55%",
+        "height": "15.5%",
+        "label": "Programme & Calendar"
+      },
+      "venue": {
+        "top": "62.5%",
+        "left": "19%",
+        "width": "61%",
+        "height": "11.5%",
+        "label": "Venue & Directions"
+      },
+      "rsvp": {
+        "top": "74%",
+        "left": "28%",
+        "width": "19%",
+        "height": "12%",
+        "label": "R.S.V.P."
+      },
+      "lookingForward": {
+        "top": "74%",
+        "left": "47%",
+        "width": "41%",
+        "height": "17%",
+        "label": "Looking Forward"
+      }
+    }
+  },
+  {
+    "id": "barat",
+    "title": "Barat Ceremony",
+    "functionName": "BARAT",
+    "subtitle": "Programme (InshaAllah)",
+    "backgroundImage": "assets/ceremonies/barat-bg.jpg",
+    "dateDisplay": "On Saturday 23rd Jan 2027",
+    "startDateTime": "2027-01-23T19:30:00+05:00",
+    "endDateTime": "2027-01-23T22:30:00+05:00",
+    "startTimeDisplay": "7:30 PM",
+    "schedule": [
+      {
+        "label": "Reception of Barat",
+        "time": "7:30 PM"
+      },
+      {
+        "label": "Dinner",
+        "time": "8:00 PM"
+      },
+      {
+        "label": "Rukhsati",
+        "time": "9:30 PM"
+      }
+    ],
+    "venue": {
+      "name": "TOPAZ MARQUEE (M-3)",
+      "address": "Behind LDA Sports Complex, Johar Town, Lahore",
+      "contacts": [
+        "042-35401313",
+        "042-35401616",
+        "042-35401516"
+      ],
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Topaz+Marquee+M-3+Behind+LDA+Sports+Complex+Johar+Town+Lahore"
+    },
+    "calendar": {
+      "summary": "Barat Ceremony — Bint-e-Habibullah & M Ziyan Shahid",
+      "description": "Reception of Barat: 7:30 PM | Dinner: 8:00 PM | Rukhsati: 9:30 PM\nVenue: Topaz Marquee (M-3), Behind LDA Sports Complex, Johar Town, Lahore.\nVenue Contacts: 042-35401313, 35401616, 35401516",
+      "location": "Topaz Marquee (M-3), Behind LDA Sports Complex, Johar Town, Lahore",
+      "timezone": "Asia/Karachi"
+    },
+    "hotspots": {
+      "programme": {
+        "top": "46%",
+        "left": "22%",
+        "width": "55%",
+        "height": "15.5%",
+        "label": "Programme & Calendar"
+      },
+      "venue": {
+        "top": "62.5%",
+        "left": "19%",
+        "width": "61%",
+        "height": "11.5%",
+        "label": "Venue & Directions"
+      },
+      "rsvp": {
+        "top": "72%",
+        "left": "11%",
+        "width": "19%",
+        "height": "11%",
+        "label": "R.S.V.P."
+      },
+      "lookingForward": {
+        "top": "72%",
+        "left": "31%",
+        "width": "56%",
+        "height": "12%",
+        "label": "Looking Forward"
+      }
+    }
+  }
+]
